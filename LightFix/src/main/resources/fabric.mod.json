@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "lightfix",
+  "version": "1.0.0",
+  "name": "Light Fix",
+  "description": "Makes dark areas visible again on Minecraft 26.1+.",
+  "authors": ["BrokenLand"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.brokenland.lightfix.LightFixClient"
+    ]
+  },
+  "mixins": [
+    "lightfix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
