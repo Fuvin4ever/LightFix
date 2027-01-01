@@ -25,10 +25,11 @@ jobs:
           gradle-version: '9.7'
 
       - name: Build
+        working-directory: LightFix
         run: gradle build
 
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
           name: LightFix-jar
-          path: build/libs/*.jar
+          path: LightFix/build/libs/*.jar
